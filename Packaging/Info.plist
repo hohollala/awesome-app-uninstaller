@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>ko</string>
+    <key>CFBundleDisplayName</key>
+    <string>어썸앱삭제기</string>
+    <key>CFBundleExecutable</key>
+    <string>AppCleaner</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon.icns</string>
+    <key>CFBundleIdentifier</key>
+    <string>local.appcleaner.desktop</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>어썸앱삭제기</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.2.8</string>
+    <key>CFBundleVersion</key>
+    <string>10</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>선택하고 확인한 앱을 휴지통으로 옮기도록 Finder에 요청합니다.</string>
+    <key>NSAppBundlesUsageDescription</key>
+    <string>선택하고 확인한 앱을 휴지통으로 옮기려면 앱 관리 권한이 필요합니다.</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+</dict>
+</plist>
